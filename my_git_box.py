@@ -1,4 +1,4 @@
-def greetings():
-    print("Hello World")
+def name():
+    print("ibrahim")
 
-greetings()    
+name()   
